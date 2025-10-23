@@ -1,0 +1,30 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.Avalonia;assembly=LiveChartsCore.SkiaSharpView.Avalonia"
+    xmlns:local="clr-namespace:AnalisisDatos"
+    x:Class="AnalisisDatos.MainWindow"
+    Title="Gráfico de Ejemplo"
+    Width="400" Height="300">
+    
+    <Grid RowDefinitions="Auto, Auto , *" ColumnDefinitions="*,*,*">
+        <!-- <TextBlock Text = "Usuario: " Grid.Row="0" Grid.Column="0"/>
+        <TextBox x:Name = "TxtUsuario" Watermark = "Escriba su usuario " Grid.Row="0" Grid.Column="1"/>
+
+        <TextBlock  Text = "Contraseña: " Grid.Row="1" Grid.Column="0"/>
+        <TextBox x:Name = "TxtContraseña" Watermark = "Escriba su contraseña " Grid.Row="1" Grid.Column="1"/> -->
+        
+        <TextBlock  Text = "BIENVENIDO" FontSize="18" Grid.Row="0" Grid.Column="0"/>
+        
+        <Button Content = "Subir Archivo" Click ="SubirArchivo" Grid.Row="1" Grid.Column="0"/>
+
+    <lvc:CartesianChart 
+                Grid.Row="2" Grid.ColumnSpan="3"
+                Series="{Binding Series}" 
+                XAxes="{Binding XAxes}"
+                x:Name="grafico"
+                IsVisible="False"/>
+    </Grid>
+
+
+</Window>
